@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Dependencias
+node_modules/
+vendor/
+
+# Expo
+.expo/
+dist/
+build/
+
+# Configuracoes privadas
+.env
+.env.*
+!.env.example
+
+# Banco de dados local
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+.vscode/
+
+# Cache
+backend/bootstrap/cache/*.php
